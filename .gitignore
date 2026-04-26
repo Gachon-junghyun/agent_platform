@@ -1,0 +1,27 @@
+# ── Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+
+# ── 가상환경 / 환경변수
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# ── 임베딩 인덱스 캐시
+embedding/.cache/
+
+# ── IDE
+.idea/
+.vscode/
+*.iml
+
+# ── OS
+.DS_Store
+Thumbs.db

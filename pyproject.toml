@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-platform"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "범용 에이전트 플랫폼 — core/nodes/tools/embedding/orchestrator/agents 레이어 구조"
+dependencies = [
+    "python-dotenv>=1.0",
+    "google-genai>=0.3",
+    "openai>=1.0",
+]
+
+[project.optional-dependencies]
+ollama = ["ollama>=0.2"]
+pdf = ["pdfplumber>=0.10"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["core*", "nodes*", "tools*", "embedding*", "orchestrator*", "agents*"]
